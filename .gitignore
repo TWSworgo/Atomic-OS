@@ -1,0 +1,7 @@
+build/
+iso/boot/atom-kernel.elf
+iso/boot/wallpaper.rgb
+*.iso
+*.o
+*.elf
+*.ppm
